@@ -55,13 +55,3 @@ gestor-tareas/
 ## Pruebas y evidencias
 Se incluyen los 13 casos de la guía y 6 pruebas adicionales con node:test y assert. Los registros reales de ejecución están en evidencias/. Para la entrega, tomar también una captura de la consola ejecutando npm start, según la guía.
 
-## Subir a GitHub
-Crear un repositorio vacío y ejecutar desde esta carpeta:
-```bash
-git init
-git add .
-git commit -m "Gestor de tareas JavaScript"
-git branch -M main
-git remote add origin URL_DE_TU_REPOSITORIO
-git push -u origin main
-```
