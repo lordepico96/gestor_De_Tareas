@@ -53,5 +53,5 @@ gestor-tareas/
 - return permite entregar el resultado de una función al código que la invoca.
 
 ## Pruebas y evidencias
-Se incluyen los 13 casos de la guía y 6 pruebas adicionales con node:test y assert. Los registros reales de ejecución están en evidencias/. Para la entrega, tomar también una captura de la consola ejecutando npm start, según la guía.
+Se incluyen los 13 casos de la guía y 6 pruebas adicionales con node:test y assert. Los registros reales de ejecución están en evidencias/.
 
