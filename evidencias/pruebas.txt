@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: CP-01 Crear tarea
+ok 1 - CP-01 Crear tarea
+  ---
+  duration_ms: 2.046335
+  type: 'test'
+  ...
+# Subtest: CP-02 Título vacío
+ok 2 - CP-02 Título vacío
+  ---
+  duration_ms: 0.401864
+  type: 'test'
+  ...
+# Subtest: CP-03 Listado vacío
+ok 3 - CP-03 Listado vacío
+  ---
+  duration_ms: 0.163101
+  type: 'test'
+  ...
+# Subtest: CP-04 ID inexistente
+ok 4 - CP-04 ID inexistente
+  ---
+  duration_ms: 0.324991
+  type: 'test'
+  ...
+# Subtest: CP-05 Actualizar sin mutar
+ok 5 - CP-05 Actualizar sin mutar
+  ---
+  duration_ms: 0.45321
+  type: 'test'
+  ...
+# Subtest: CP-06 Estado inválido
+ok 6 - CP-06 Estado inválido
+  ---
+  duration_ms: 0.296829
+  type: 'test'
+  ...
+# Subtest: CP-07 Eliminar
+ok 7 - CP-07 Eliminar
+  ---
+  duration_ms: 0.302277
+  type: 'test'
+  ...
+# Subtest: CP-08 Filtrar
+ok 8 - CP-08 Filtrar
+  ---
+  duration_ms: 0.200667
+  type: 'test'
+  ...
+# Subtest: CP-09 Resumen
+ok 9 - CP-09 Resumen
+  ---
+  duration_ms: 0.501381
+  type: 'test'
+  ...
+# Subtest: CP-10 Hay pendientes
+ok 10 - CP-10 Hay pendientes
+  ---
+  duration_ms: 0.444397
+  type: 'test'
+  ...
+# Subtest: CP-11 Todas completadas vacío
+ok 11 - CP-11 Todas completadas vacío
+  ---
+  duration_ms: 0.211092
+  type: 'test'
+  ...
+# Subtest: CP-12 Orden sin mutar
+ok 12 - CP-12 Orden sin mutar
+  ---
+  duration_ms: 7.625013
+  type: 'test'
+  ...
+# Subtest: CP-13 Títulos
+ok 13 - CP-13 Títulos
+  ---
+  duration_ms: 0.163492
+  type: 'test'
+  ...
+# Subtest: Actualizar ID inexistente
+ok 14 - Actualizar ID inexistente
+  ---
+  duration_ms: 0.153818
+  type: 'test'
+  ...
+# Subtest: Filtro inválido
+ok 15 - Filtro inválido
+  ---
+  duration_ms: 0.143713
+  type: 'test'
+  ...
+# Subtest: Eliminar ID inexistente devuelve copia
+ok 16 - Eliminar ID inexistente devuelve copia
+  ---
+  duration_ms: 0.148629
+  type: 'test'
+  ...
+# Subtest: Resumen vacío
+ok 17 - Resumen vacío
+  ---
+  duration_ms: 0.12843
+  type: 'test'
+  ...
+# Subtest: Todas completadas
+ok 18 - Todas completadas
+  ---
+  duration_ms: 0.120939
+  type: 'test'
+  ...
+# Subtest: Sin pendientes
+ok 19 - Sin pendientes
+  ---
+  duration_ms: 0.109602
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 117.110405
